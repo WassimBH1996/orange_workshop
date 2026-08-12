@@ -32,6 +32,9 @@ class _AddBikeScreenState extends State<AddBikeScreen> {
     'Urban',
     'Kids',
     'BMX',
+    'Gravel',
+    'Downhill',
+    'Enduro',
   ];
 
   Future<File> _saveImagePermanently(File image) async {

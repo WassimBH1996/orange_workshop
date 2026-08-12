@@ -76,6 +76,8 @@ flutter:
     - assets/images/sb160.jpg
     - assets/images/trek_marlin_7.jpg
     - assets/images/splash.gif
+    - assets/images/trek_emonda.jpg
+    - assets/images/specialized_diverge.jpg
 
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images

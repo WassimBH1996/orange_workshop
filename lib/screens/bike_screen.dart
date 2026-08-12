@@ -27,6 +27,9 @@ class _BikeScreenState extends State<BikeScreen> {
     'Urban',
     'Kids',
     'BMX',
+    'Gravel',
+    'Downhill',
+    'Enduro',
   ];
 
   @override

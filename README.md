@@ -15,3 +15,18 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+# Orange Workshop
+
+## Screenshots
+
+### Home screen
+![Home Screen](screenshots/home_screen.png)
+
+### Bike details
+![Bike details](screenshots/bike_details_screen.PNG)
+
+### Add a bike
+![ADD BIKE](screenshots/add_new_bike_screen.PNG)
+
+### Favorite
+![Favorite](screenshots/favorite_screen.PNG)
